@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  background: radial-gradient(circle at 20% 20%, #102a43, transparent 50%),
+    radial-gradient(circle at 80% 0%, #1f6feb, transparent 55%),
+    linear-gradient(160deg, #040b16 0%, #02060d 45%, #050912 100%);
+  min-height: 100vh;
+}
+
+#app {
+  min-height: 100vh;
+}

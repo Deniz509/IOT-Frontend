@@ -1,0 +1,49 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "MqttListener",
+    "version": "1.0"
+  },
+  "paths": {
+    "/mqtt/messages": {
+      "get": {
+        "tags": [
+          "MqttListener"
+        ],
+        "operationId": "GetMqttMessages",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/mqtt/brokers": {
+      "get": {
+        "tags": [
+          "MqttListener"
+        ],
+        "operationId": "GetMqttBrokers",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/mqtt/topics": {
+      "get": {
+        "tags": [
+          "MqttListener"
+        ],
+        "operationId": "GetMqttTopics",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": { }
+}

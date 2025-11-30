@@ -1,0 +1,128 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\deniz\\OneDrive - Aarhus universitet\\7. semester (bachelor)\\IOT\\Kode\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{517C09A6-FA6D-440D-483E-6C0EB705CF9B}|Backend\\MqttListener\\MqttListener.csproj|c:\\users\\deniz\\onedrive - aarhus universitet\\7. semester (bachelor)\\iot\\kode\\backend\\mqttlistener\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{517C09A6-FA6D-440D-483E-6C0EB705CF9B}|Backend\\MqttListener\\MqttListener.csproj|solutionrelative:backend\\mqttlistener\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517C09A6-FA6D-440D-483E-6C0EB705CF9B}|Backend\\MqttListener\\MqttListener.csproj|c:\\users\\deniz\\onedrive - aarhus universitet\\7. semester (bachelor)\\iot\\kode\\backend\\mqttlistener\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{517C09A6-FA6D-440D-483E-6C0EB705CF9B}|Backend\\MqttListener\\MqttListener.csproj|solutionrelative:backend\\mqttlistener\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517C09A6-FA6D-440D-483E-6C0EB705CF9B}|Backend\\MqttListener\\MqttListener.csproj|c:\\users\\deniz\\onedrive - aarhus universitet\\7. semester (bachelor)\\iot\\kode\\backend\\mqttlistener\\configuration\\firestoreoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517C09A6-FA6D-440D-483E-6C0EB705CF9B}|Backend\\MqttListener\\MqttListener.csproj|solutionrelative:backend\\mqttlistener\\configuration\\firestoreoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517C09A6-FA6D-440D-483E-6C0EB705CF9B}|Backend\\MqttListener\\MqttListener.csproj|c:\\users\\deniz\\onedrive - aarhus universitet\\7. semester (bachelor)\\iot\\kode\\backend\\mqttlistener\\services\\mqttsubscriberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517C09A6-FA6D-440D-483E-6C0EB705CF9B}|Backend\\MqttListener\\MqttListener.csproj|solutionrelative:backend\\mqttlistener\\services\\mqttsubscriberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517C09A6-FA6D-440D-483E-6C0EB705CF9B}|Backend\\MqttListener\\MqttListener.csproj|c:\\users\\deniz\\onedrive - aarhus universitet\\7. semester (bachelor)\\iot\\kode\\backend\\mqttlistener\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{517C09A6-FA6D-440D-483E-6C0EB705CF9B}|Backend\\MqttListener\\MqttListener.csproj|solutionrelative:backend\\mqttlistener\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{517C09A6-FA6D-440D-483E-6C0EB705CF9B}|Backend\\MqttListener\\MqttListener.csproj|c:\\users\\deniz\\onedrive - aarhus universitet\\7. semester (bachelor)\\iot\\kode\\backend\\mqttlistener\\configuration\\mqttoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{517C09A6-FA6D-440D-483E-6C0EB705CF9B}|Backend\\MqttListener\\MqttListener.csproj|solutionrelative:backend\\mqttlistener\\configuration\\mqttoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FirestoreOptions.cs",
+              "DocumentMoniker": "C:\\Users\\deniz\\OneDrive - Aarhus universitet\\7. semester (bachelor)\\IOT\\Kode\\Backend\\MqttListener\\Configuration\\FirestoreOptions.cs",
+              "RelativeDocumentMoniker": "Backend\\MqttListener\\Configuration\\FirestoreOptions.cs",
+              "ToolTip": "C:\\Users\\deniz\\OneDrive - Aarhus universitet\\7. semester (bachelor)\\IOT\\Kode\\Backend\\MqttListener\\Configuration\\FirestoreOptions.cs",
+              "RelativeToolTip": "Backend\\MqttListener\\Configuration\\FirestoreOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T13:47:37.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\deniz\\OneDrive - Aarhus universitet\\7. semester (bachelor)\\IOT\\Kode\\Backend\\MqttListener\\Dockerfile",
+              "RelativeDocumentMoniker": "Backend\\MqttListener\\Dockerfile",
+              "ToolTip": "C:\\Users\\deniz\\OneDrive - Aarhus universitet\\7. semester (bachelor)\\IOT\\Kode\\Backend\\MqttListener\\Dockerfile",
+              "RelativeToolTip": "Backend\\MqttListener\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-28T14:08:49.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\deniz\\OneDrive - Aarhus universitet\\7. semester (bachelor)\\IOT\\Kode\\Backend\\MqttListener\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Backend\\MqttListener\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\deniz\\OneDrive - Aarhus universitet\\7. semester (bachelor)\\IOT\\Kode\\Backend\\MqttListener\\appsettings.Development.json",
+              "RelativeToolTip": "Backend\\MqttListener\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-28T13:49:24.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\deniz\\OneDrive - Aarhus universitet\\7. semester (bachelor)\\IOT\\Kode\\Backend\\MqttListener\\appsettings.json",
+              "RelativeDocumentMoniker": "Backend\\MqttListener\\appsettings.json",
+              "ToolTip": "C:\\Users\\deniz\\OneDrive - Aarhus universitet\\7. semester (bachelor)\\IOT\\Kode\\Backend\\MqttListener\\appsettings.json",
+              "RelativeToolTip": "Backend\\MqttListener\\appsettings.json",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAB4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-28T13:13:38.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MqttSubscriberService.cs",
+              "DocumentMoniker": "C:\\Users\\deniz\\OneDrive - Aarhus universitet\\7. semester (bachelor)\\IOT\\Kode\\Backend\\MqttListener\\Services\\MqttSubscriberService.cs",
+              "RelativeDocumentMoniker": "Backend\\MqttListener\\Services\\MqttSubscriberService.cs",
+              "ToolTip": "C:\\Users\\deniz\\OneDrive - Aarhus universitet\\7. semester (bachelor)\\IOT\\Kode\\Backend\\MqttListener\\Services\\MqttSubscriberService.cs",
+              "RelativeToolTip": "Backend\\MqttListener\\Services\\MqttSubscriberService.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAmwBcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T12:14:18.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MqttOptions.cs",
+              "DocumentMoniker": "C:\\Users\\deniz\\OneDrive - Aarhus universitet\\7. semester (bachelor)\\IOT\\Kode\\Backend\\MqttListener\\Configuration\\MqttOptions.cs",
+              "RelativeDocumentMoniker": "Backend\\MqttListener\\Configuration\\MqttOptions.cs",
+              "ToolTip": "C:\\Users\\deniz\\OneDrive - Aarhus universitet\\7. semester (bachelor)\\IOT\\Kode\\Backend\\MqttListener\\Configuration\\MqttOptions.cs",
+              "RelativeToolTip": "Backend\\MqttListener\\Configuration\\MqttOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T12:14:13.785Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

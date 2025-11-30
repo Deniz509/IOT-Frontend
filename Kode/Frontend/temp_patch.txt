@@ -1,0 +1,20 @@
+*** Begin Patch
+*** Update File: src/components/TopHoursCard.tsx
+@@
+-          {top.map((hour) => (
+-            <ListItem key={hour.hour} disableGutters>
+-              <ListItemText
+-                primary={`${hour.period || `${hour.hour}:00`} - ${hour.total} events`}`
+-                secondary={`Entries: ${hour.in.toLocaleString()}  Exits: ${hour.out.toLocaleString()}`}
+-              />
+-            </ListItem>
+-          ))}
++          {top.map((hour) => (
++            <ListItem key={hour.hour} disableGutters>
++              <ListItemText
++                primary={`${hour.period || `${hour.hour}:00`} · ${hour.total.toLocaleString()} events`}
++                secondary={`Entries: ${hour.in.toLocaleString()} • Exits: ${hour.out.toLocaleString()}`}
++              />
++            </ListItem>
++          ))}
+*** End Patch
